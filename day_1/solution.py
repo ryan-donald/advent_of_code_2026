@@ -13,4 +13,3 @@ ascending = sorted(ids.items(), key=lambda item: item[1])
 
 print(descending[0][0] * descending[1][0] * descending[2][0])
 print(ascending[0][0] * ascending[1][0] * ascending[2][0])
-
